@@ -1,11 +1,9 @@
-# enum_type
+# enum-type
 
-enum_type - Algebraic enum/variant types with pattern matching.
+Enum with pattern matching. Zero dependencies, single file, Python 3.8+.
 
 ## Usage
 
 ```bash
-python3 enum_type.py --test
+python3 enum_type.py --help
 ```
-
-Zero dependencies. Python 3.8+.
